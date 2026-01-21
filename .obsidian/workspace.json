@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "8188bac08c605dfd",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc7f0b46e85f2bd6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a9b3c9c4782c74b4",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c024110e00ac0a63",
+    "type": "split",
+    "children": [
+      {
+        "id": "b53ca0985eb3f475",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4998d84902a7b3de",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "893a3a369625fd30",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b0ea7ee6305ec2ca",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "49ee97e089438777",
+    "type": "split",
+    "children": [
+      {
+        "id": "a28d9bd83e5d82e9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "383d82039fe0029b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Exam Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Exam Notes"
+            }
+          },
+          {
+            "id": "cfc30f917810c1f1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Exam Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Exam Notes"
+            }
+          },
+          {
+            "id": "cb96862b49486aaf",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8d4b3ffce46b4d17",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "af239e7cda4bf22c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Exam Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Exam Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a9b3c9c4782c74b4",
+  "lastOpenFiles": [
+    "NLP/4text_classification.md",
+    "NLP/1_analyze.md",
+    "Exam Notes.md",
+    "Untitled",
+    "Untitled 1.md",
+    "Untitled.md",
+    "NLP/3_conversional.md",
+    "NLP/2_QA.md",
+    "Information_extraction/1intro.md",
+    "CV/1intro.md",
+    "Agent_ai/6_A2A_Protocol.md",
+    "Agent_ai/5agent_framework.md",
+    "Agent_ai/4MCP.md",
+    "Agent_ai/3multiAGENT.md",
+    "Agent_ai/2custom_tools.md",
+    "Agent_ai/1intro.md",
+    "Gen_Ai_Apps/6performance.md",
+    "Gen_Ai_Apps/5resposibleai.md",
+    "Gen_Ai_Apps/4finetune.md",
+    "Gen_Ai_Apps/3RAG.md",
+    "Gen_Ai_Apps/2development_of_llM.md",
+    "Gen_Ai_Apps/1starting.md",
+    "NLP/6translation.md",
+    "Information_extraction",
+    "NLP/7speech.md",
+    "CV",
+    "Pasted image 20251230093000.png",
+    "NLP/5Custom_Named_entity.md",
+    "Pasted image 20251226175851.png",
+    "NLP/2_Q",
+    "robert-pattinson-batman-gif-by-grillax.gif",
+    "serious-brian-cox-gif-by-successionhbo.gif",
+    "Agent_ai/vmwar.md",
+    "NLP",
+    "Untitled.canvas"
+  ]
+}
